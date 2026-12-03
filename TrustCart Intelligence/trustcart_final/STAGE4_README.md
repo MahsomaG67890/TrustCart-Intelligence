@@ -1,0 +1,6 @@
+# Stage 4 — Premium frontend checkpoint
+Extract the trustcart folder to a separate XAMPP htdocs location. Import database/trustcart_stage3.sql into a fresh database only if Stage 3 has not already been installed. This checkpoint uses the same Stage 3 schema and connection configuration. Do not overwrite your existing database.
+
+Shared premium.css applies to all pages using the shared header. Home hero now uses a responsive bento layout with database counts, removes fabricated brand examples and retains search/navigation. Existing local product illustrations are retained. Analytics uses offline PHP-generated SVG charts and accessible exact-value tables: monthly complaints, listings and non-canceled units, status donut, customer/seller cumulative growth, risk distribution, and all-seller reliability bars. Year filter applies to dated records; current assessments are explicitly all-year. Registration/listing dates are proxies for imported records. No new synthetic records were added.
+
+PHP syntax checks recorded in STAGE4_PHP_LINT.txt. Browser rendering, mobile visual QA, live MySQL integration and end-to-end tests remain unverified. Stage 3 limitations remain, including incomplete EERD normalization and checkout. This is not a final production release.

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 440" role="img" aria-labelledby="t">
+  <title id="t">Laptop showing a product with a low-risk badge, protected by a shield</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e0e7ff"/><stop offset="1" stop-color="#f5f6ff"/></linearGradient>
+    <linearGradient id="scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fafaff"/><stop offset="1" stop-color="#e0e7ff"/></linearGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#3730a3" flood-opacity=".18"/></filter>
+  </defs>
+  <circle cx="290" cy="220" r="190" fill="url(#bg)"/>
+  <circle cx="470" cy="70" r="10" fill="#4f46e5" opacity=".35"/>
+  <circle cx="90" cy="330" r="14" fill="#4f46e5" opacity=".25"/>
+  <circle cx="505" cy="300" r="6" fill="#3730a3" opacity=".3"/>
+
+  <!-- Laptop -->
+  <g filter="url(#sh)">
+    <rect x="130" y="110" width="300" height="190" rx="14" fill="#1e1b4b"/>
+    <rect x="142" y="122" width="276" height="166" rx="6" fill="url(#scr)"/>
+    <path d="M100 300h360l-22 26H122z" fill="#c7d2fe"/>
+    <rect x="250" y="300" width="60" height="7" rx="3" fill="#a5b4fc"/>
+  </g>
+  <!-- Screen content: product card -->
+  <rect x="160" y="138" width="110" height="132" rx="8" fill="#fff" stroke="#e3e5f0"/>
+  <rect x="170" y="148" width="90" height="56" rx="6" fill="#e0e7ff"/>
+  <rect x="192" y="166" width="46" height="20" rx="4" fill="#3730a3"/>
+  <circle cx="226" cy="176" r="3" fill="#fff"/><circle cx="216" cy="176" r="3" fill="#fff"/>
+  <rect x="170" y="212" width="70" height="7" rx="3" fill="#1e1b4b"/>
+  <rect x="170" y="224" width="50" height="6" rx="3" fill="#c7d2fe"/>
+  <rect x="170" y="240" width="58" height="18" rx="9" fill="#2e7d32"/>
+  <text x="199" y="253" font-family="Arial, sans-serif" font-size="9" font-weight="700" fill="#fff" text-anchor="middle">LOW RISK</text>
+  <!-- Screen content: reasons list -->
+  <g font-family="Arial, sans-serif" font-size="9" fill="#48606f">
+    <text x="285" y="152" font-weight="700" fill="#1e1b4b" font-size="11">Why this score?</text>
+    <circle cx="291" cy="171" r="5" fill="#2e7d32"/><path d="M288.5 171l2 2 3.5-4" stroke="#fff" stroke-width="1.6" fill="none"/>
+    <text x="301" y="174">Fair market price</text>
+    <circle cx="291" cy="191" r="5" fill="#2e7d32"/><path d="M288.5 191l2 2 3.5-4" stroke="#fff" stroke-width="1.6" fill="none"/>
+    <text x="301" y="194">Verified seller</text>
+    <circle cx="291" cy="211" r="5" fill="#2e7d32"/><path d="M288.5 211l2 2 3.5-4" stroke="#fff" stroke-width="1.6" fill="none"/>
+    <text x="301" y="214">Positive reviews</text>
+    <circle cx="291" cy="231" r="5" fill="#2e7d32"/><path d="M288.5 231l2 2 3.5-4" stroke="#fff" stroke-width="1.6" fill="none"/>
+    <text x="301" y="234">No complaints</text>
+  </g>
+  <rect x="285" y="248" width="118" height="8" rx="4" fill="#e9eef2"/>
+  <rect x="285" y="248" width="20" height="8" rx="4" fill="#2e7d32"/>
+
+  <!-- Floating card: high risk warning -->
+  <g filter="url(#sh)">
+    <rect x="40" y="120" width="128" height="62" rx="10" fill="#fff"/>
+    <path d="M62 135l12 21H50z" fill="#c00000"/>
+    <rect x="61" y="142" width="2.4" height="7" fill="#fff"/><circle cx="62.2" cy="152" r="1.4" fill="#fff"/>
+    <text x="84" y="145" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#c00000">High risk</text>
+    <text x="84" y="160" font-family="Arial, sans-serif" font-size="9" fill="#6c7f8e">Price 71% below</text>
+    <text x="84" y="172" font-family="Arial, sans-serif" font-size="9" fill="#6c7f8e">market value</text>
+  </g>
+
+  <!-- Floating card: trusted seller -->
+  <g filter="url(#sh)">
+    <rect x="400" y="80" width="130" height="66" rx="10" fill="#fff"/>
+    <text x="414" y="102" font-family="Arial, sans-serif" font-size="10" fill="#6c7f8e">Seller reliability</text>
+    <text x="414" y="128" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#2e7d32">98</text>
+    <text x="443" y="128" font-family="Arial, sans-serif" font-size="10" fill="#6c7f8e">/ 100</text>
+    <g fill="#f0ad4e">
+      <path d="M480 117l2.4 4.9 5.4.8-3.9 3.8.9 5.3-4.8-2.5-4.8 2.5.9-5.3-3.9-3.8 5.4-.8z"/>
+      <path d="M500 117l2.4 4.9 5.4.8-3.9 3.8.9 5.3-4.8-2.5-4.8 2.5.9-5.3-3.9-3.8 5.4-.8z"/>
+    </g>
+  </g>
+
+  <!-- Shield -->
+  <g filter="url(#sh)">
+    <path d="M440 250l52 18v38c0 32-23 56-52 68-29-12-52-36-52-68v-38z" fill="#4f46e5"/>
+    <path d="M440 262l40 14v30c0 25-18 44-40 54-22-10-40-29-40-54v-30z" fill="#3730a3"/>
+    <path d="M422 310l13 13 25-27" stroke="#fff" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Database cylinder -->
+  <g filter="url(#sh)">
+    <ellipse cx="98" cy="262" rx="40" ry="12" fill="#3730a3"/>
+    <path d="M58 262v52c0 7 18 12 40 12s40-5 40-12v-52c0 7-18 12-40 12s-40-5-40-12z" fill="#4f46e5"/>
+    <path d="M58 288c0 7 18 12 40 12s40-5 40-12" stroke="#e0e7ff" stroke-width="2" fill="none"/>
+  </g>
+</svg>

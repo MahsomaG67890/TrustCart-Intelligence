@@ -1,0 +1,13 @@
+<?php
+require 'includes/customer_actions.php'; require_role('customer'); require 'includes/db_connect.php';
+$uid=(int)$_SESSION['user_id']; $id=(int)($_POST['item']??$_GET['item']??0); $error='';
+$types=['Counterfeit concern','Misleading listing','Item not delivered','Damaged item','Safety issue','Late delivery','Other'];
+$q=$conn->prepare("SELECT oi.order_item_id,oi.order_id,oi.product_id,p.seller_id,p.product_name FROM order_item oi JOIN customer_order co ON co.order_id=oi.order_id JOIN product p ON p.product_id=oi.product_id WHERE co.user_id=? ORDER BY co.order_date DESC");
+$q->bind_param('i',$uid);$q->execute();$items=array_column($q->get_result()->fetch_all(MYSQLI_ASSOC),null,'order_item_id');
+if ($_SERVER['REQUEST_METHOD']==='POST') {customer_post();$desc=trim($_POST['description']??'');$rating=(int)($_POST['rating']??0);$type=$_POST['type']??'';
+if (!isset($items[$id])) $error='Select an eligible item from your own orders.'; else {if (!in_array($type,$types,true)||strlen($desc)<20||strlen($desc)>2000) $error='Choose a type and enter 20–2000 characters.';}
+if (!$error){$a=$items[$id];$pid=(int)$a['product_id'];$oid=(int)$a['order_id'];$sid=(int)$a['seller_id'];try{$q=$conn->prepare("INSERT INTO complaint(order_id,product_id,user_id,seller_id,complaint_type,description) VALUES (?,?,?,?,?,?)");$q->bind_param('iiiiss',$oid,$pid,$uid,$sid,$type,$desc);$q->execute();$_SESSION['flash']='Complaint submitted successfully.';header('Location: customer_dashboard.php');exit;}catch(mysqli_sql_exception $e){$error='Unable to save submission.';}}
+}
+$pageTitle='Complaint';require 'includes/header.php'; ?>
+<div class="container py-4" style="max-width:760px"><h2><?= h($pageTitle) ?></h2><p>Choose an item from your own orders.</p><?php if($error): ?><div class="alert alert-danger"><?= h($error) ?></div><?php endif; ?>
+<?php if(!$items): ?><p>No eligible items.</p><?php else: ?><form method="post" class="d-grid gap-3"><input type="hidden" name="csrf" value="<?= h(customer_token()) ?>"><label>Order item<select class="form-select" name="item" required><?php foreach($items as $a): ?><option value="<?= (int)$a['order_item_id'] ?>" <?= $id===$a['order_item_id']?'selected':'' ?>>#<?= (int)$a['order_id'] ?> — <?= h($a['product_name']) ?></option><?php endforeach; ?></select></label><label>Complaint type<select class="form-select" name="type"><?php foreach($types as $t): ?><option><?= h($t) ?></option><?php endforeach; ?></select></label><label>Details<textarea class="form-control" name="description" maxlength="2000"></textarea></label><button class="btn btn-primary">Submit</button></form><?php endif; ?><a href="customer_dashboard.php">Back to account</a></div><?php require 'includes/footer.php'; ?>

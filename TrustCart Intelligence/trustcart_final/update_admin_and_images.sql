@@ -1,0 +1,11 @@
+USE `trustcart_final`;
+START TRANSACTION;
+UPDATE users SET first_name='Admin', last_name='' WHERE email='admin@trustcart.test' AND role='admin';
+UPDATE product_image pi JOIN product p ON p.product_id=pi.product_id SET pi.image_url='https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=800&q=85' WHERE p.category_id=1 AND p.product_id IN (2,5,6,9,10) AND pi.is_primary=1 AND pi.image_url='assets/img/products/cat-1.svg';
+UPDATE product_image pi JOIN product p ON p.product_id=pi.product_id SET pi.image_url='https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=800&q=85' WHERE p.category_id=2 AND p.product_id IN (3,15,20,26,29) AND pi.is_primary=1 AND pi.image_url='assets/img/products/cat-2.svg';
+UPDATE product_image pi JOIN product p ON p.product_id=pi.product_id SET pi.image_url='https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=800&q=85' WHERE p.category_id=3 AND p.product_id IN (14,18,21,28,32) AND pi.is_primary=1 AND pi.image_url='assets/img/products/cat-3.svg';
+UPDATE product_image pi JOIN product p ON p.product_id=pi.product_id SET pi.image_url='https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=85' WHERE p.category_id=4 AND p.product_id IN (7,24,27,31,33) AND pi.is_primary=1 AND pi.image_url='assets/img/products/cat-4.svg';
+UPDATE product_image pi JOIN product p ON p.product_id=pi.product_id SET pi.image_url='https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&w=800&q=85' WHERE p.category_id=5 AND p.product_id IN (17,19,22,25,40) AND pi.is_primary=1 AND pi.image_url='assets/img/products/cat-5.svg';
+UPDATE product_image pi JOIN product p ON p.product_id=pi.product_id SET pi.image_url='https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?auto=format&fit=crop&w=800&q=85' WHERE p.category_id=6 AND p.product_id IN (1,4,8,12,16) AND pi.is_primary=1 AND pi.image_url='assets/img/products/cat-6.svg';
+COMMIT;
+SELECT COUNT(DISTINCT product_id) AS representative_photo_products FROM product_image WHERE image_url LIKE 'https://images.unsplash.com/photo-%';

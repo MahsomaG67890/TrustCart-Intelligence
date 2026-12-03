@@ -1,0 +1,14 @@
+{
+  "products": 90,
+  "sellers": 58,
+  "customers": 202,
+  "orders": 202,
+  "reviews": 198,
+  "complaints": 24,
+  "status": {
+    "delivered": 198,
+    "invoiced": 2,
+    "processing": 1,
+    "shipped": 1
+  }
+}

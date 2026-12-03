@@ -1,0 +1,22 @@
+/* TrustCart Phase 2 visual refresh. Load AFTER existing Bootstrap/theme CSS. */
+:root { --tc-ink:#172554; --tc-violet:#5145e5; --tc-blue:#2563eb; --tc-mint:#e8faf3; }
+body { background:#f7f9fd; color:#1e293b; }
+h1,h2,h3,h4,h5,.section-title { letter-spacing:-.025em; color:var(--tc-ink); }
+.card { border:1px solid #e4eaf4; border-radius:18px; overflow:hidden; }
+.shadow-soft { box-shadow:0 14px 40px rgba(28,45,92,.065)!important; }
+.btn { border-radius:11px; font-weight:600; }
+.btn-primary { background:var(--tc-violet); border-color:var(--tc-violet); }
+.btn-primary:hover { background:#4034d0; border-color:#4034d0; }
+.form-control,.form-select { border-radius:10px; border-color:#d7e0ee; min-height:43px; }
+.form-control:focus,.form-select:focus { border-color:#827af2; box-shadow:0 0 0 .22rem rgba(81,69,229,.11); }
+.form-label { color:#34456b; }
+.hero { background:radial-gradient(circle at 15% 10%,#ebeaff 0,transparent 44%),radial-gradient(circle at 88% 20%,#e5f8f7 0,transparent 40%),#f9fbff; }
+.hover-lift { transition:transform .18s ease,box-shadow .18s ease; }
+.hover-lift:hover { transform:translateY(-4px);box-shadow:0 16px 40px rgba(28,45,92,.12)!important; }
+.tc-feature { padding:20px; border-radius:16px; background:white; border:1px solid #e4eaf4; }
+.tc-hero-note { font-size:.85rem; color:#53627c; }
+.tc-step { border-left:3px solid var(--tc-violet); padding-left:15px; margin-bottom:18px; }
+.tc-pill { background:#eff2ff; color:#3730a3; border-radius:100px; padding:5px 11px; font-size:.78rem; font-weight:700; }
+@media(max-width:767px) { .display-5 { font-size:2.25rem; } .card-body.p-4 { padding:1.25rem!important; } }
+
+.tc-demo-banner{background:#eff6ff;border-bottom:1px solid #dbeafe;color:#334d72;font-size:.78rem;padding:.48rem 0}.tc-demo-banner strong{color:#233f75}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #93c5fd!important;outline-offset:2px}.navbar .nav-link{font-weight:550}.auth-card{margin-top:2rem;margin-bottom:3rem}.form-control,.form-select{min-height:42px}.btn{font-weight:600;transition:transform .15s ease,box-shadow .15s ease}.btn:hover{transform:translateY(-1px)}@media(max-width:767px){.tc-demo-banner{font-size:.72rem}.hero h1{font-size:2.25rem}}

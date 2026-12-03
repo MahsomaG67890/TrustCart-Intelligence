@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 440" role="img" aria-labelledby="t">
+  <title id="t">Shopping bag, phone with a tech store and a cart full of products</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e0e7ff"/><stop offset="1" stop-color="#ccfbf1"/></linearGradient>
+    <linearGradient id="bag" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6366f1"/><stop offset="1" stop-color="#4338ca"/></linearGradient>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#0f9488"/></linearGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#3730a3" flood-opacity=".18"/></filter>
+  </defs>
+
+  <!-- background -->
+  <circle cx="280" cy="220" r="180" fill="url(#bg)"/>
+  <circle cx="110" cy="90" r="10" fill="#a5b4fc"/>
+  <circle cx="470" cy="330" r="7" fill="#5eead4"/>
+  <circle cx="490" cy="110" r="5" fill="#a5b4fc"/>
+  <path d="M60 300 l8 8 m0 -8 l-8 8" stroke="#a5b4fc" stroke-width="3" stroke-linecap="round"/>
+  <path d="M470 60 l8 8 m0 -8 l-8 8" stroke="#5eead4" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- phone -->
+  <g filter="url(#sh)">
+    <rect x="205" y="55" width="160" height="320" rx="26" fill="#1e1b4b"/>
+    <rect x="215" y="68" width="140" height="294" rx="18" fill="#ffffff"/>
+    <rect x="262" y="74" width="46" height="8" rx="4" fill="#1e1b4b"/>
+    <!-- app header -->
+    <rect x="225" y="92" width="120" height="24" rx="8" fill="#eef2ff"/>
+    <circle cx="238" cy="104" r="6" fill="#4f46e5"/>
+    <rect x="249" y="100" width="44" height="8" rx="4" fill="#4f46e5"/>
+    <circle cx="333" cy="104" r="5" fill="#14b8a6"/>
+    <!-- product tiles -->
+    <g>
+      <rect x="225" y="124" width="56" height="70" rx="8" fill="#f5f6ff"/>
+      <rect x="235" y="134" width="36" height="22" rx="3" fill="#312e81"/>
+      <rect x="231" y="157" width="44" height="4" rx="2" fill="#a5b4fc"/>
+      <rect x="231" y="168" width="34" height="5" rx="2.5" fill="#1e1b4b"/>
+      <rect x="231" y="178" width="24" height="9" rx="4.5" fill="#22c55e"/>
+    </g>
+    <g>
+      <rect x="289" y="124" width="56" height="70" rx="8" fill="#f5f6ff"/>
+      <rect x="297" y="140" width="40" height="14" rx="3" fill="#1e1b4b"/>
+      <rect x="301" y="144" width="10" height="6" rx="1" fill="#4f46e5"/>
+      <rect x="295" y="168" width="34" height="5" rx="2.5" fill="#1e1b4b"/>
+      <rect x="295" y="178" width="24" height="9" rx="4.5" fill="#22c55e"/>
+    </g>
+    <g>
+      <rect x="225" y="202" width="56" height="70" rx="8" fill="#f5f6ff"/>
+      <path d="M241 220 a12 12 0 0 1 24 0 v10 h-4 v-10 a8 8 0 0 0 -16 0 v10 h-4z" fill="#4f46e5"/>
+      <rect x="238" y="228" width="8" height="12" rx="3" fill="#312e81"/>
+      <rect x="260" y="228" width="8" height="12" rx="3" fill="#312e81"/>
+      <rect x="231" y="246" width="34" height="5" rx="2.5" fill="#1e1b4b"/>
+      <rect x="231" y="256" width="24" height="9" rx="4.5" fill="#22c55e"/>
+    </g>
+    <g>
+      <rect x="289" y="202" width="56" height="70" rx="8" fill="#f5f6ff"/>
+      <rect x="301" y="212" width="32" height="28" rx="4" fill="#0f766e"/>
+      <rect x="309" y="219" width="16" height="14" rx="2" fill="#1e1b4b"/>
+      <rect x="295" y="246" width="34" height="5" rx="2.5" fill="#1e1b4b"/>
+      <rect x="295" y="256" width="24" height="9" rx="4.5" fill="#f59e0b"/>
+    </g>
+    <!-- add to cart button -->
+    <rect x="225" y="284" width="120" height="30" rx="10" fill="#4f46e5"/>
+    <rect x="252" y="295" width="66" height="8" rx="4" fill="#ffffff" opacity=".9"/>
+    <rect x="225" y="324" width="120" height="26" rx="10" fill="#eef2ff"/>
+    <rect x="258" y="333" width="54" height="8" rx="4" fill="#a5b4fc"/>
+  </g>
+
+  <!-- shopping bag -->
+  <g filter="url(#sh)">
+    <path d="M78 214 h112 l10 168 a10 10 0 0 1 -10 10 h-112 a10 10 0 0 1 -10 -10z" fill="url(#bag)"/>
+    <path d="M104 216 v-22 a30 30 0 0 1 60 0 v22" fill="none" stroke="#312e81" stroke-width="8" stroke-linecap="round"/>
+    <path d="M134 268 l26 10 v20 c0 20 -12 34 -26 40 c-14 -6 -26 -20 -26 -40 v-20z" fill="#ffffff"/>
+    <path d="M122 302 l9 9 l16 -18" fill="none" stroke="#14b8a6" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- cart -->
+  <g filter="url(#sh)" transform="translate(16 0)">
+    <rect x="392" y="236" width="40" height="40" rx="6" fill="url(#teal)"/>
+    <rect x="436" y="226" width="44" height="50" rx="6" fill="#6366f1"/>
+    <rect x="412" y="210" width="30" height="30" rx="5" fill="#f59e0b"/>
+    <path d="M362 214 h22 l22 98 h96 l18 -78 h-118" fill="none" stroke="#1e1b4b" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M394 276 h106" stroke="#1e1b4b" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="418" cy="338" r="14" fill="#1e1b4b"/>
+    <circle cx="418" cy="338" r="5" fill="#ffffff"/>
+    <circle cx="488" cy="338" r="14" fill="#1e1b4b"/>
+    <circle cx="488" cy="338" r="5" fill="#ffffff"/>
+  </g>
+
+  <!-- price tag -->
+  <g filter="url(#sh)" transform="rotate(-12 430 120)">
+    <path d="M380 96 h76 a8 8 0 0 1 8 8 v40 a8 8 0 0 1 -8 8 h-76 l-22 -28z" fill="#ffffff"/>
+    <circle cx="376" cy="124" r="5" fill="#c7d2fe"/>
+    <text x="420" y="132" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#1e1b4b">$89</text>
+  </g>
+
+  <!-- rating chip -->
+  <g filter="url(#sh)">
+    <rect x="70" y="120" width="112" height="40" rx="12" fill="#ffffff"/>
+    <g fill="#f59e0b">
+      <path d="M90 130 l3.5 7 7.5 1 -5.5 5 1.5 7.5 -7 -3.8 -7 3.8 1.5 -7.5 -5.5 -5 7.5 -1z"/>
+      <path d="M112 130 l3.5 7 7.5 1 -5.5 5 1.5 7.5 -7 -3.8 -7 3.8 1.5 -7.5 -5.5 -5 7.5 -1z"/>
+      <path d="M134 130 l3.5 7 7.5 1 -5.5 5 1.5 7.5 -7 -3.8 -7 3.8 1.5 -7.5 -5.5 -5 7.5 -1z"/>
+      <path d="M156 130 l3.5 7 7.5 1 -5.5 5 1.5 7.5 -7 -3.8 -7 3.8 1.5 -7.5 -5.5 -5 7.5 -1z"/>
+    </g>
+  </g>
+</svg>
